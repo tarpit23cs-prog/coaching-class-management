@@ -23,27 +23,27 @@ A Python CLI application to manage student records, fees, and attendance using L
 
 ### Update Student
 
-![Update](Screenshots/UPDATE STUDENT.png)
+![Update](Screenshots/UPDATE_STUDENT.png)
 
 ### Search Student
 
-![Search](Screenshots/SEARCH STUDENT.png)
+![Search](Screenshots/SEARCH_STUDENT.png)
 
 ### Display All Students
 
-![Display](Screenshots/DISPLAY ALL STUDENT.png)
+![Display](Screenshots/DISPLAY_ALL_STUDENT.png)
 
 ### Fees Information
 
-![Fees](Screenshots/FEES INFORMATION.png)
+![Fees](Screenshots/FEES_INFORMATION.png)
 
 ### Attendance Display
 
-![Attendance](Screenshots/ATTENDACE DISPLAY.png)
+![Attendance](Screenshots/ATTENDACE_DISPLAY.png)
 
 ### Mark Attendance
 
-![Mark](Screenshots/MARK ATTENDANCE.png)
+![Mark](Screenshots/MARK_ATTENDANCE.png)
 
 ## Run
 
